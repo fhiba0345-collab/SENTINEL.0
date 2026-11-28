@@ -1,0 +1,21 @@
+=== SENTINEL SECURITY REPORT ===
+
+WARNING: Repeated failed logins detected!
+IP Address: 192.168.1.10
+Failed Attempts: 4
+
+WARNING: Repeated failed logins detected!
+IP Address: 192.168.1.20
+Failed Attempts: 3
+
+WARNING: Repeated failed logins detected!
+IP Address: 192.168.1.30
+Failed Attempts: 3
+
+ALERT: Successful login after repeated failures!
+IP Address: 192.168.1.10
+
+ALERT: Multiple usernames detected from one IP!
+IP Address: 192.168.1.30
+Number of usernames: 3
+
